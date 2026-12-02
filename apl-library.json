@@ -1,0 +1,20 @@
+{
+  "name": "zarr",
+  "package": "zarr",
+  "version": "1.0.0",
+  "title": "مكتبة zarr — تخزين المصفوفات الضخمة للغة APL",
+  "description": "تخزين المصفوفات الضخمة. كلمات عربية للغة APL تلف حزمة zarr.",
+  "entry": "zarr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zarr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zarr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zarr"
+}
